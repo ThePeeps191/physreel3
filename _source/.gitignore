@@ -1,0 +1,8 @@
+out/
+__pycache__/
+.venv/
+.DS_Store
+
+.ruff_cache/
+/*.mp4
+/Cover-*.jpg
